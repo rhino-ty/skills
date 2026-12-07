@@ -24,7 +24,7 @@ npx skills add rhino-ty/game-architect      # this project only (.claude/skills)
 
 | Skill | What it does | Repository |
 |---|---|---|
-| `game-architect` | End-to-end indie game design: system mechanics, numeric balancing, GDD, narrative, audio, marketing and post-launch ops | [game-architect](https://github.com/rhino-ty/game-architect) |
+| `game-architect` | Game design for solo indie teams: scope to ship, exact balancing calculators (TTK, gacha pity, enhancement, retention), dated Steam / engine / legal facts | [game-architect](https://github.com/rhino-ty/game-architect) |
 | `principled-git-commit` | Conventional Commits plus a five-step commit workflow and per-project dialect scaffolding | [principled-git-commit](https://github.com/rhino-ty/principled-git-commit) |
 | `apca-contrast` | APCA-W3 contrast measurement with fontLookupAPCA pass/fail, Tailwind v4 / shadcn token audits | [apca-contrast-skill](https://github.com/rhino-ty/apca-contrast-skill) |
 | `ui-audit-method` | Audit a UI codebase by measurement, not impression | [ui-audit-method](https://github.com/rhino-ty/ui-audit-method) |

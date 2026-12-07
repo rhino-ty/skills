@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "game-architect",
-      "description": "End-to-end indie game design: system mechanics, numeric balancing, GDD, narrative, audio, marketing and post-launch ops.",
+      "description": "Game design for solo and small indie teams: scope to ship, exact balancing calculators (TTK, gacha pity, enhancement, retention), and dated Steam, engine and legal facts.",
       "source": {
         "source": "github",
         "repo": "rhino-ty/game-architect"
