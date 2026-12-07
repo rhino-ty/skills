@@ -1,0 +1,157 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "rhino-ty",
+  "description": "Claude Code skills by Taeyeon Yoon (rhino-ty): game design, git commits, accessibility, UI audits, Korean law and Obsidian writing.",
+  "owner": {
+    "name": "Taeyeon Yoon",
+    "url": "https://github.com/rhino-ty"
+  },
+  "plugins": [
+    {
+      "name": "game-architect",
+      "description": "End-to-end indie game design: system mechanics, numeric balancing, GDD, narrative, audio, marketing and post-launch ops.",
+      "source": {
+        "source": "github",
+        "repo": "rhino-ty/game-architect"
+      },
+      "category": "game-dev",
+      "keywords": [
+        "game-design",
+        "gdd",
+        "balancing",
+        "indie"
+      ],
+      "homepage": "https://github.com/rhino-ty/game-architect",
+      "license": "MIT"
+    },
+    {
+      "name": "principled-git-commit",
+      "description": "Conventional Commits plus a five-step commit workflow and per-project dialect scaffolding, written for git log, blame, bisect and AI readers.",
+      "source": {
+        "source": "github",
+        "repo": "rhino-ty/principled-git-commit"
+      },
+      "category": "development",
+      "keywords": [
+        "git",
+        "commit",
+        "conventional-commits"
+      ],
+      "homepage": "https://github.com/rhino-ty/principled-git-commit",
+      "license": "MIT"
+    },
+    {
+      "name": "apca-contrast",
+      "description": "APCA-W3 v0.1.9 contrast measurement with fontLookupAPCA pass/fail, including Tailwind v4 / shadcn oklch token audits in light and dark mode.",
+      "source": {
+        "source": "github",
+        "repo": "rhino-ty/apca-contrast-skill"
+      },
+      "category": "design",
+      "keywords": [
+        "accessibility",
+        "apca",
+        "contrast",
+        "tailwind"
+      ],
+      "homepage": "https://github.com/rhino-ty/apca-contrast-skill",
+      "license": "MIT"
+    },
+    {
+      "name": "ui-audit-method",
+      "description": "Audit a UI codebase by measurement, not impression: counted pitfalls, render verification and a baseline that keeps verdicts settled.",
+      "source": {
+        "source": "github",
+        "repo": "rhino-ty/ui-audit-method"
+      },
+      "category": "design",
+      "keywords": [
+        "ui",
+        "audit",
+        "frontend"
+      ],
+      "homepage": "https://github.com/rhino-ty/ui-audit-method",
+      "license": "MIT"
+    },
+    {
+      "name": "web-project-plan",
+      "description": "Structured interview that scaffolds a new web-app project plan: stack, scope, AGENTS.md and milestones.",
+      "source": {
+        "source": "github",
+        "repo": "rhino-ty/web-project-plan"
+      },
+      "category": "development",
+      "keywords": [
+        "planning",
+        "nextjs",
+        "scaffold"
+      ],
+      "homepage": "https://github.com/rhino-ty/web-project-plan",
+      "license": "MIT"
+    },
+    {
+      "name": "k-law-assistant",
+      "description": "Korean law lookup: statutes, articles, cases and revisions, with everyday-language keyword mapping and an official DRF fallback.",
+      "source": {
+        "source": "github",
+        "repo": "rhino-ty/k-law-assistant"
+      },
+      "category": "research",
+      "keywords": [
+        "korean-law",
+        "legal",
+        "statute"
+      ],
+      "homepage": "https://github.com/rhino-ty/k-law-assistant",
+      "license": "MIT"
+    },
+    {
+      "name": "obsidian-write",
+      "description": "Obsidian vault writing conventions: heading rules, Korean-safe emphasis, a 5-axis tag model, PARA and frontmatter.",
+      "source": {
+        "source": "github",
+        "repo": "rhino-ty/obsidian-write"
+      },
+      "category": "writing",
+      "keywords": [
+        "obsidian",
+        "markdown",
+        "notes"
+      ],
+      "homepage": "https://github.com/rhino-ty/obsidian-write",
+      "license": "MIT"
+    },
+    {
+      "name": "polymedia-review-skill",
+      "description": "Deep, Socratic review notes for books, games, movies and music, written in Obsidian format.",
+      "source": {
+        "source": "github",
+        "repo": "rhino-ty/polymedia-review-skill"
+      },
+      "category": "writing",
+      "keywords": [
+        "review",
+        "obsidian",
+        "notes"
+      ],
+      "homepage": "https://github.com/rhino-ty/polymedia-review-skill",
+      "license": "MIT"
+    },
+    {
+      "name": "review-myblog-converter",
+      "description": "Convert Obsidian review notes into your own blog tone for Naver Blog, Tistory or Velog.",
+      "source": {
+        "source": "github",
+        "repo": "rhino-ty/review-myblog-converter"
+      },
+      "category": "writing",
+      "keywords": [
+        "blog",
+        "review",
+        "tone"
+      ],
+      "homepage": "https://github.com/rhino-ty/review-myblog-converter",
+      "license": "MIT"
+    }
+  ]
+}

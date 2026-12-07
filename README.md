@@ -1,0 +1,43 @@
+# rhino-ty skills
+
+Claude Code skills by [Taeyeon Yoon](https://github.com/rhino-ty), collected in one plugin marketplace. Each skill lives in its own repository with its own README, CHANGELOG and MIT license. This repository only lists them, so you can install any of them with two commands.
+
+## Install
+
+### As Claude Code plugins
+
+```
+/plugin marketplace add rhino-ty/skills
+/plugin install game-architect@rhino-ty
+```
+
+Replace `game-architect` with any name from the table. `/plugin` with no arguments opens a browser for the whole list. Plugins update with `/plugin marketplace update rhino-ty`.
+
+### With the skills CLI (any agent that reads SKILL.md)
+
+```
+npx skills add rhino-ty/game-architect -g   # all projects (~/.claude/skills)
+npx skills add rhino-ty/game-architect      # this project only (.claude/skills)
+```
+
+## Skills
+
+| Skill | What it does | Repository |
+|---|---|---|
+| `game-architect` | End-to-end indie game design: system mechanics, numeric balancing, GDD, narrative, audio, marketing and post-launch ops | [game-architect](https://github.com/rhino-ty/game-architect) |
+| `principled-git-commit` | Conventional Commits plus a five-step commit workflow and per-project dialect scaffolding | [principled-git-commit](https://github.com/rhino-ty/principled-git-commit) |
+| `apca-contrast` | APCA-W3 contrast measurement with fontLookupAPCA pass/fail, Tailwind v4 / shadcn token audits | [apca-contrast-skill](https://github.com/rhino-ty/apca-contrast-skill) |
+| `ui-audit-method` | Audit a UI codebase by measurement, not impression | [ui-audit-method](https://github.com/rhino-ty/ui-audit-method) |
+| `web-project-plan` | Structured interview that scaffolds a new web-app project plan | [web-project-plan](https://github.com/rhino-ty/web-project-plan) |
+| `k-law-assistant` | Korean law lookup with everyday-language keyword mapping | [k-law-assistant](https://github.com/rhino-ty/k-law-assistant) |
+| `obsidian-write` | Obsidian vault writing conventions (headings, Korean-safe emphasis, tags, PARA) | [obsidian-write](https://github.com/rhino-ty/obsidian-write) |
+| `polymedia-review-skill` | Deep, Socratic review notes for books, games, movies and music | [polymedia-review-skill](https://github.com/rhino-ty/polymedia-review-skill) |
+| `review-myblog-converter` | Turn Obsidian review notes into your own blog tone | [review-myblog-converter](https://github.com/rhino-ty/review-myblog-converter) |
+
+## Issues and changes
+
+Open issues and pull requests in the skill's own repository. This repository changes only when a skill is added, renamed or removed.
+
+## License
+
+MIT. Each skill repository carries its own MIT license.
