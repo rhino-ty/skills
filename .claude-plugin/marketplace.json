@@ -1,7 +1,7 @@
 {
   "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
   "name": "rhino-ty",
-  "description": "Claude Code skills by Taeyeon Yoon (rhino-ty): game design, git commits, accessibility, UI audits, Korean law and Obsidian writing.",
+  "description": "Claude Code skills by Taeyeon Yoon (rhino-ty): game design, git commits, accessibility, UI audits, Korean law, Obsidian writing and velog posts.",
   "owner": {
     "name": "Taeyeon Yoon",
     "url": "https://github.com/rhino-ty"
@@ -151,6 +151,23 @@
         "tone"
       ],
       "homepage": "https://github.com/rhino-ty/review-myblog-converter",
+      "license": "MIT"
+    },
+    {
+      "name": "velog-craft",
+      "description": "Write, decorate, check and thumbnail velog.io posts: decorations that survive publishing, a local replica of velog's sanitizer, Korean style lint and 2:1 thumbnails.",
+      "source": {
+        "source": "github",
+        "repo": "rhino-ty/velog-craft"
+      },
+      "category": "writing",
+      "keywords": [
+        "velog",
+        "blog",
+        "markdown",
+        "korean"
+      ],
+      "homepage": "https://github.com/rhino-ty/velog-craft",
       "license": "MIT"
     }
   ]
