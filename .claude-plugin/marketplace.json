@@ -22,7 +22,11 @@
         "indie"
       ],
       "homepage": "https://github.com/rhino-ty/game-architect",
-      "license": "MIT"
+      "license": "MIT",
+      "author": {
+        "name": "Taeyeon Yoon",
+        "url": "https://github.com/rhino-ty"
+      }
     },
     {
       "name": "principled-git-commit",
@@ -38,7 +42,11 @@
         "conventional-commits"
       ],
       "homepage": "https://github.com/rhino-ty/principled-git-commit",
-      "license": "MIT"
+      "license": "MIT",
+      "author": {
+        "name": "Taeyeon Yoon",
+        "url": "https://github.com/rhino-ty"
+      }
     },
     {
       "name": "apca-contrast",
@@ -55,7 +63,11 @@
         "tailwind"
       ],
       "homepage": "https://github.com/rhino-ty/apca-contrast-skill",
-      "license": "MIT"
+      "license": "MIT",
+      "author": {
+        "name": "Taeyeon Yoon",
+        "url": "https://github.com/rhino-ty"
+      }
     },
     {
       "name": "ui-audit-method",
@@ -71,7 +83,11 @@
         "frontend"
       ],
       "homepage": "https://github.com/rhino-ty/ui-audit-method",
-      "license": "MIT"
+      "license": "MIT",
+      "author": {
+        "name": "Taeyeon Yoon",
+        "url": "https://github.com/rhino-ty"
+      }
     },
     {
       "name": "web-project-plan",
@@ -87,7 +103,11 @@
         "scaffold"
       ],
       "homepage": "https://github.com/rhino-ty/web-project-plan",
-      "license": "MIT"
+      "license": "MIT",
+      "author": {
+        "name": "Taeyeon Yoon",
+        "url": "https://github.com/rhino-ty"
+      }
     },
     {
       "name": "k-law-assistant",
@@ -103,7 +123,11 @@
         "statute"
       ],
       "homepage": "https://github.com/rhino-ty/k-law-assistant",
-      "license": "MIT"
+      "license": "MIT",
+      "author": {
+        "name": "Taeyeon Yoon",
+        "url": "https://github.com/rhino-ty"
+      }
     },
     {
       "name": "obsidian-write",
@@ -119,7 +143,11 @@
         "notes"
       ],
       "homepage": "https://github.com/rhino-ty/obsidian-write",
-      "license": "MIT"
+      "license": "MIT",
+      "author": {
+        "name": "Taeyeon Yoon",
+        "url": "https://github.com/rhino-ty"
+      }
     },
     {
       "name": "polymedia-review-skill",
@@ -135,7 +163,11 @@
         "notes"
       ],
       "homepage": "https://github.com/rhino-ty/polymedia-review-skill",
-      "license": "MIT"
+      "license": "MIT",
+      "author": {
+        "name": "Taeyeon Yoon",
+        "url": "https://github.com/rhino-ty"
+      }
     },
     {
       "name": "review-myblog-converter",
@@ -151,7 +183,11 @@
         "tone"
       ],
       "homepage": "https://github.com/rhino-ty/review-myblog-converter",
-      "license": "MIT"
+      "license": "MIT",
+      "author": {
+        "name": "Taeyeon Yoon",
+        "url": "https://github.com/rhino-ty"
+      }
     },
     {
       "name": "velog-craft",
@@ -168,7 +204,11 @@
         "korean"
       ],
       "homepage": "https://github.com/rhino-ty/velog-craft",
-      "license": "MIT"
+      "license": "MIT",
+      "author": {
+        "name": "Taeyeon Yoon",
+        "url": "https://github.com/rhino-ty"
+      }
     }
   ]
 }
