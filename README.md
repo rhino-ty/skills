@@ -8,23 +8,23 @@ Claude Code skills by [Taeyeon Yoon](https://github.com/rhino-ty), collected in 
 
 ```
 /plugin marketplace add rhino-ty/skills
-/plugin install game-architect@rhino-ty
+/plugin install indie-game-design@rhino-ty
 ```
 
-Replace `game-architect` with any name from the table. `/plugin` with no arguments opens a browser for the whole list. Plugins update with `/plugin marketplace update rhino-ty`.
+Replace `indie-game-design` with any name from the table. `/plugin` with no arguments opens a browser for the whole list. Plugins update with `/plugin marketplace update rhino-ty`.
 
 ### With the skills CLI (any agent that reads SKILL.md)
 
 ```
-npx skills add rhino-ty/game-architect -g   # all projects (~/.claude/skills)
-npx skills add rhino-ty/game-architect      # this project only (.claude/skills)
+npx skills add rhino-ty/indie-game-design -g   # all projects (~/.claude/skills)
+npx skills add rhino-ty/indie-game-design      # this project only (.claude/skills)
 ```
 
 ## Skills
 
 | Skill | What it does | Repository |
 |---|---|---|
-| `game-architect` | Game design for solo indie teams: scope to ship, exact balancing calculators (TTK, gacha pity, enhancement, retention), dated Steam / engine / legal facts | [game-architect](https://github.com/rhino-ty/game-architect) |
+| `indie-game-design` | Game design for solo indie teams: scope to ship, exact balancing calculators (TTK, gacha pity, enhancement, retention), dated Steam / engine / legal facts | [indie-game-design](https://github.com/rhino-ty/indie-game-design) |
 | `principled-git-commit` | Conventional Commits plus a five-step commit workflow and per-project dialect scaffolding | [principled-git-commit](https://github.com/rhino-ty/principled-git-commit) |
 | `apca-contrast` | APCA-W3 contrast measurement with fontLookupAPCA pass/fail, Tailwind v4 / shadcn token audits | [apca-contrast-skill](https://github.com/rhino-ty/apca-contrast-skill) |
 | `ui-audit-method` | Audit a UI codebase by measurement, not impression | [ui-audit-method](https://github.com/rhino-ty/ui-audit-method) |
