@@ -30,7 +30,7 @@
     },
     {
       "name": "principled-git-commit",
-      "description": "Conventional Commits plus a five-step commit workflow and per-project dialect scaffolding, written for git log, blame, bisect and AI readers.",
+      "description": "Git commit messages in Conventional Commits style that follow the repo's own convention first, with amend / revert / breaking-change rules, a commit-msg linter that skips merge, revert and fixup messages, and a per-project dialect.",
       "source": {
         "source": "github",
         "repo": "rhino-ty/principled-git-commit"
@@ -39,7 +39,9 @@
       "keywords": [
         "git",
         "commit",
-        "conventional-commits"
+        "conventional-commits",
+        "commitlint",
+        "git-hooks"
       ],
       "homepage": "https://github.com/rhino-ty/principled-git-commit",
       "license": "MIT",

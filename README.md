@@ -25,7 +25,7 @@ npx skills add rhino-ty/indie-game-design      # this project only (.claude/skil
 | Skill | What it does | Repository |
 |---|---|---|
 | `indie-game-design` | Game design for solo indie teams: scope to ship, exact balancing calculators (TTK, gacha pity, enhancement, retention), dated Steam / engine / legal facts | [indie-game-design](https://github.com/rhino-ty/indie-game-design) |
-| `principled-git-commit` | Conventional Commits plus a five-step commit workflow and per-project dialect scaffolding | [principled-git-commit](https://github.com/rhino-ty/principled-git-commit) |
+| `principled-git-commit` | Conventional Commits that follow the repo's own convention first, amend / revert / breaking-change rules, a commit-msg linter and a per-project dialect | [principled-git-commit](https://github.com/rhino-ty/principled-git-commit) |
 | `apca-contrast` | APCA-W3 contrast measurement with fontLookupAPCA pass/fail, Tailwind v4 / shadcn token audits | [apca-contrast-skill](https://github.com/rhino-ty/apca-contrast-skill) |
 | `ui-audit-method` | Audit a UI codebase by measurement, not impression | [ui-audit-method](https://github.com/rhino-ty/ui-audit-method) |
 | `web-project-plan` | Structured interview that scaffolds a new web-app project plan | [web-project-plan](https://github.com/rhino-ty/web-project-plan) |
