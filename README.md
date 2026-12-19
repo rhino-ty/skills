@@ -39,6 +39,15 @@ npx skills add rhino-ty/indie-game-design      # this project only (.claude/skil
 
 Open issues and pull requests in the skill's own repository. This repository changes only when a skill is added, renamed or removed.
 
+### Renamed skills
+
+| Old name | New name | Since |
+|---|---|---|
+| `game-architect` | `indie-game-design` | 2026-12-19 |
+
+- Claude Code plugin: run `/plugin marketplace update rhino-ty`. The marketplace's `renames` map moves an installed `game-architect` to `indie-game-design` and rewrites `enabledPlugins`. If Claude Code then reports the plugin as not cached, run `/reload-plugins`.
+- skills CLI: run `npx skills remove game-architect -g`, then `npx skills add rhino-ty/indie-game-design -g` (drop `-g` for a project install). The old repository URL redirects, but a reinstall gives the folder the new name.
+
 ## License
 
 MIT. Each skill repository carries its own MIT license.

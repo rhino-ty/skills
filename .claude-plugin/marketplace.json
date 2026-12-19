@@ -210,5 +210,8 @@
         "url": "https://github.com/rhino-ty"
       }
     }
-  ]
+  ],
+  "renames": {
+    "game-architect": "indie-game-design"
+  }
 }
