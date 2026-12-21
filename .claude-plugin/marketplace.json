@@ -173,7 +173,7 @@
     },
     {
       "name": "review-myblog-converter",
-      "description": "Convert Obsidian review notes into your own blog tone for Naver Blog, Tistory or Velog.",
+      "description": "Turn review notes (Obsidian, Logseq, Notion, Bear or plain markdown) into Korean blog posts for Naver Blog, Tistory or Velog, in a neutral default tone or your own tone file, without adding feelings the note does not have.",
       "source": {
         "source": "github",
         "repo": "rhino-ty/review-myblog-converter"
@@ -182,7 +182,12 @@
       "keywords": [
         "blog",
         "review",
-        "tone"
+        "tone",
+        "korean",
+        "naver-blog",
+        "tistory",
+        "velog",
+        "obsidian"
       ],
       "homepage": "https://github.com/rhino-ty/review-myblog-converter",
       "license": "MIT",

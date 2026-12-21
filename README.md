@@ -32,7 +32,7 @@ npx skills add rhino-ty/indie-game-design      # this project only (.claude/skil
 | `k-law-assistant` | Korean law lookup with everyday-language keyword mapping | [k-law-assistant](https://github.com/rhino-ty/k-law-assistant) |
 | `obsidian-write` | Obsidian vault writing conventions (headings, Korean-safe emphasis, tags, PARA) | [obsidian-write](https://github.com/rhino-ty/obsidian-write) |
 | `polymedia-review-skill` | Deep, Socratic review notes for books, games, movies and music | [polymedia-review-skill](https://github.com/rhino-ty/polymedia-review-skill) |
-| `review-myblog-converter` | Turn Obsidian review notes into your own blog tone | [review-myblog-converter](https://github.com/rhino-ty/review-myblog-converter) |
+| `review-myblog-converter` | Turn review notes into Korean blog posts, in a default tone or your own | [review-myblog-converter](https://github.com/rhino-ty/review-myblog-converter) |
 | `velog-craft` | Write, decorate, check and thumbnail velog.io posts with markup that survives publishing | [velog-craft](https://github.com/rhino-ty/velog-craft) |
 
 ## Issues and changes
