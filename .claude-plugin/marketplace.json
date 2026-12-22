@@ -133,7 +133,7 @@
     },
     {
       "name": "obsidian-write",
-      "description": "Obsidian vault writing conventions: heading rules, Korean-safe emphasis, a 5-axis tag model, PARA and frontmatter.",
+      "description": "Obsidian vault note conventions with a post-write check: heading and rule placement, CJK-safe bold under the CommonMark flanking rule, sticker icons, opt-in tags, PARA and Korean punctuation.",
       "source": {
         "source": "github",
         "repo": "rhino-ty/obsidian-write"
@@ -142,7 +142,10 @@
       "keywords": [
         "obsidian",
         "markdown",
-        "notes"
+        "notes",
+        "cjk",
+        "korean",
+        "commonmark"
       ],
       "homepage": "https://github.com/rhino-ty/obsidian-write",
       "license": "MIT",
