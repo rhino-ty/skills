@@ -26,7 +26,7 @@ npx skills add rhino-ty/indie-game-design      # this project only (.claude/skil
 |---|---|---|
 | `indie-game-design` | Game design for solo indie teams: scope to ship, exact balancing calculators (TTK, gacha pity, enhancement, retention), dated Steam / engine / legal facts | [indie-game-design](https://github.com/rhino-ty/indie-game-design) |
 | `principled-git-commit` | Conventional Commits that follow the repo's own convention first, amend / revert / breaking-change rules, a commit-msg linter and a per-project dialect | [principled-git-commit](https://github.com/rhino-ty/principled-git-commit) |
-| `apca-contrast` | APCA-W3 contrast measurement with fontLookupAPCA pass/fail, Tailwind v4 / shadcn token audits | [apca-contrast-skill](https://github.com/rhino-ty/apca-contrast-skill) |
+| `apca-color-contrast` | Color contrast from a script: WCAG 2.x AA and APCA Lc side by side, nearest passing color with the hue kept, Tailwind v4 / shadcn theme audits | [apca-color-contrast](https://github.com/rhino-ty/apca-color-contrast) |
 | `ui-audit-method` | Audit a UI codebase by measurement, not impression | [ui-audit-method](https://github.com/rhino-ty/ui-audit-method) |
 | `web-project-plan` | Structured interview that scaffolds a new web-app project plan | [web-project-plan](https://github.com/rhino-ty/web-project-plan) |
 | `k-law-assistant` | Korean law lookup: statute text in force today from law.go.kr, upcoming amendments, precedent search | [k-law-assistant](https://github.com/rhino-ty/k-law-assistant) |

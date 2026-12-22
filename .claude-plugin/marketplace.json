@@ -51,20 +51,25 @@
       }
     },
     {
-      "name": "apca-contrast",
-      "description": "APCA-W3 v0.1.9 contrast measurement with fontLookupAPCA pass/fail, including Tailwind v4 / shadcn oklch token audits in light and dark mode.",
+      "name": "apca-color-contrast",
+      "description": "Color contrast from a bundled script: WCAG 2.x ratio with AA, APCA Lc with its Bronze level and the fontLookupAPCA size, the nearest passing color with the hue kept, and Tailwind v4 / shadcn theme audits in light and dark mode.",
       "source": {
         "source": "github",
-        "repo": "rhino-ty/apca-contrast-skill"
+        "repo": "rhino-ty/apca-color-contrast"
       },
       "category": "design",
       "keywords": [
         "accessibility",
         "apca",
-        "contrast",
-        "tailwind"
+        "color-contrast",
+        "contrast-checker",
+        "wcag",
+        "dark-mode",
+        "tailwind",
+        "shadcn",
+        "oklch"
       ],
-      "homepage": "https://github.com/rhino-ty/apca-contrast-skill",
+      "homepage": "https://github.com/rhino-ty/apca-color-contrast",
       "license": "MIT",
       "author": {
         "name": "Taeyeon Yoon",
@@ -230,6 +235,7 @@
     }
   ],
   "renames": {
-    "game-architect": "indie-game-design"
+    "game-architect": "indie-game-design",
+    "apca-contrast": "apca-color-contrast"
   }
 }
