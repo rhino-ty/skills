@@ -29,7 +29,7 @@ npx skills add rhino-ty/indie-game-design      # this project only (.claude/skil
 | `apca-contrast` | APCA-W3 contrast measurement with fontLookupAPCA pass/fail, Tailwind v4 / shadcn token audits | [apca-contrast-skill](https://github.com/rhino-ty/apca-contrast-skill) |
 | `ui-audit-method` | Audit a UI codebase by measurement, not impression | [ui-audit-method](https://github.com/rhino-ty/ui-audit-method) |
 | `web-project-plan` | Structured interview that scaffolds a new web-app project plan | [web-project-plan](https://github.com/rhino-ty/web-project-plan) |
-| `k-law-assistant` | Korean law lookup with everyday-language keyword mapping | [k-law-assistant](https://github.com/rhino-ty/k-law-assistant) |
+| `k-law-assistant` | Korean law lookup: statute text in force today from law.go.kr, upcoming amendments, precedent search | [k-law-assistant](https://github.com/rhino-ty/k-law-assistant) |
 | `obsidian-write` | Obsidian vault note conventions with a post-write check (headings, CJK-safe bold, tags, PARA) | [obsidian-write](https://github.com/rhino-ty/obsidian-write) |
 | `polymedia-review-skill` | Deep, Socratic review notes for books, games, movies and music. Only what you said goes in the note | [polymedia-review-skill](https://github.com/rhino-ty/polymedia-review-skill) |
 | `review-myblog-converter` | Turn review notes into Korean blog posts, in a default tone or your own | [review-myblog-converter](https://github.com/rhino-ty/review-myblog-converter) |

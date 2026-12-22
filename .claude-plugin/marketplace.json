@@ -113,7 +113,7 @@
     },
     {
       "name": "k-law-assistant",
-      "description": "Korean law lookup: statutes, articles, cases and revisions, with everyday-language keyword mapping and an official DRF fallback.",
+      "description": "Korean law lookup: the statute text in force today from law.go.kr with no API key, upcoming amendments, annex links, precedent search and everyday-language keyword mapping.",
       "source": {
         "source": "github",
         "repo": "rhino-ty/k-law-assistant"
@@ -122,7 +122,9 @@
       "keywords": [
         "korean-law",
         "legal",
-        "statute"
+        "statute",
+        "precedent",
+        "law-go-kr"
       ],
       "homepage": "https://github.com/rhino-ty/k-law-assistant",
       "license": "MIT",
