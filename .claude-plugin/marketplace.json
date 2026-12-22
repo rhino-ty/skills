@@ -153,7 +153,7 @@
     },
     {
       "name": "polymedia-review-skill",
-      "description": "Deep, Socratic review notes for books, games, movies and music, written in Obsidian format.",
+      "description": "Deep, Socratic review notes for books, games, movies and music: an interview draws out your own take, and the note holds only what you said and the scores you gave. Markdown for Obsidian, Logseq or any folder.",
       "source": {
         "source": "github",
         "repo": "rhino-ty/polymedia-review-skill"
@@ -162,7 +162,13 @@
       "keywords": [
         "review",
         "obsidian",
-        "notes"
+        "notes",
+        "book-review",
+        "movie-review",
+        "game-review",
+        "music-review",
+        "logseq",
+        "interview"
       ],
       "homepage": "https://github.com/rhino-ty/polymedia-review-skill",
       "license": "MIT",
