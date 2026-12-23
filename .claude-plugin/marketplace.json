@@ -98,7 +98,7 @@
     },
     {
       "name": "web-project-plan",
-      "description": "Structured interview that scaffolds a new web-app project plan: stack, scope, AGENTS.md and milestones.",
+      "description": "Interview that takes a new web app from an idea or a chosen stack to a scaffolded project: stack, v1 scope, AGENTS.md or CLAUDE.md, and only the docs the answers need.",
       "source": {
         "source": "github",
         "repo": "rhino-ty/web-project-plan"
@@ -106,8 +106,10 @@
       "category": "development",
       "keywords": [
         "planning",
+        "scaffold",
+        "agents-md",
         "nextjs",
-        "scaffold"
+        "vite"
       ],
       "homepage": "https://github.com/rhino-ty/web-project-plan",
       "license": "MIT",

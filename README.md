@@ -28,7 +28,7 @@ npx skills add rhino-ty/indie-game-design      # this project only (.claude/skil
 | `principled-git-commit` | Conventional Commits that follow the repo's own convention first, amend / revert / breaking-change rules, a commit-msg linter and a per-project dialect | [principled-git-commit](https://github.com/rhino-ty/principled-git-commit) |
 | `apca-color-contrast` | Color contrast from a script: WCAG 2.x AA and APCA Lc side by side, nearest passing color with the hue kept, Tailwind v4 / shadcn theme audits | [apca-color-contrast](https://github.com/rhino-ty/apca-color-contrast) |
 | `ui-audit-method` | Audit a UI codebase by measurement, not impression | [ui-audit-method](https://github.com/rhino-ty/ui-audit-method) |
-| `web-project-plan` | Structured interview that scaffolds a new web-app project plan | [web-project-plan](https://github.com/rhino-ty/web-project-plan) |
+| `web-project-plan` | Interview that takes a new web app from an idea or a chosen stack to a scaffolded project with an agent context file | [web-project-plan](https://github.com/rhino-ty/web-project-plan) |
 | `k-law-assistant` | Korean law lookup: statute text in force today from law.go.kr, upcoming amendments, precedent search | [k-law-assistant](https://github.com/rhino-ty/k-law-assistant) |
 | `obsidian-write` | Obsidian vault note conventions with a post-write check (headings, CJK-safe bold, tags, PARA) | [obsidian-write](https://github.com/rhino-ty/obsidian-write) |
 | `polymedia-review-skill` | Deep, Socratic review notes for books, games, movies and music. Only what you said goes in the note | [polymedia-review-skill](https://github.com/rhino-ty/polymedia-review-skill) |
